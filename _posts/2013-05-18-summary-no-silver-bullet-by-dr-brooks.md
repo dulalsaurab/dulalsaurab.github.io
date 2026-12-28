@@ -2,7 +2,7 @@
 layout: post
 categories: ComputerScience   
 title: "Summary: No Silver Bullet by Dr. Brooks"
-tags: [ComptuerScience, Opinion, Silver Bullet]
+tags: [ComputerScience, Opinion, Silver Bullet]
 author: Saurab Dulal
 ---
 <style>

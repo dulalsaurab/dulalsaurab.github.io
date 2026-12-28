@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='DULAL.SAURAB@GMAIL.COM'>DULAL.SAURAB@GMAIL.COM</a>
+subtitle: <a href='mailto:dulal.saurab@gmail.com'>DULAL.SAURAB@GMAIL.COM</a>
 
 profile:
   align: right

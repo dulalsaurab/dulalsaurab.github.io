@@ -3,8 +3,8 @@ layout: post
 title: 'A Dark Corner'
 date: 2025-04-04 07:00:00-0400
 description: A Dark Corner of Existence
-tags: formatting blockquotes
-categories: blog, fiction
+tags: fiction
+categories: [blog, fiction]
 giscus_comments: true
 related_posts: true
 ---

@@ -3,8 +3,8 @@ layout: post
 title: Reflection, could be a dream
 date: 2025-01-25 07:00:00-0400
 description: Reflection, could be a dream
-tags: formatting blockquotes
-categories: sample-posts
+tags: reflection
+categories: blog
 giscus_comments: true
 related_posts: true
 ---

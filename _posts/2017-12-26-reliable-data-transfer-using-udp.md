@@ -1,6 +1,5 @@
 ---
 layout: post
-title: Markdown CheatSheet
 categories: ComputerScience
 title: Reliable data transfer using UDP 
 author: Saurab Dulal
@@ -10,7 +9,7 @@ created_gmt: 2017/12/27 18:21:34
 comment_status: open
 post_name: street-childrens-diary-kathmandu-nepal
 post_type: post
-tags: [UPD, TCP, Network, Data Transfer, Python]
+tags: [UDP, TCP, Network, Data Transfer, Python]
 ---
 <style>
 body {
@@ -64,12 +63,12 @@ The high-level flow, state and the class diagram of the project are shown below.
 
 ## Flow Diagram
 
-The flow diagram of the UPD file transfer is shown in the image below.
+The flow diagram of the UDP file transfer is shown in the image below.
 
 ![alt text](/assets/img/flow_chart.png){: .responsive-img}
 
 ```
-Figure: Flow Diagram - UPD file download process using client-server model
+Figure: Flow Diagram - UDP file download process using client-server model
 ```
 _Note: The symbols used in the flow diagram are adopted from the standard flow diagram design._
 

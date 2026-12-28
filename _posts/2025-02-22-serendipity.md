@@ -1,10 +1,10 @@
 ---
 layout: post
 title: 'Roll Number 48: A Twist of Fate'
-date: 2025-01-25 07:00:00-0400
+date: 2025-02-22 07:00:00-0400
 description: 48th Roll Number - A Twist of Fate
-tags: formatting blockquotes
-categories: sample-posts
+tags: reflection
+categories: blog
 giscus_comments: true
 related_posts: true
 ---
@@ -36,7 +36,7 @@ I packed my bag—half a sack of rice, and some spices—and headed to Kathmandu
 
 One particular Day, a wave of envy, mixed with a powerful surge of motivation, ran through my veins. I had never experienced anything like it before—it was in the air, in the serene greenery of Pulchowk’s campus grounds, surrounding me like an unspoken force. Slowly, I started planting the dream of studying there. I still remember the day I spoke with a few students on campus. That day, I silently prayed to God to give me an opportunity to study there. And so, my routine continued—mornings at PEA for preparation, afternoons at Pulchowk, soaking in the atmosphere, imagining myself walking those same paths as a student.
 
-After about a month of this ritual, the day of the entrance exam arrived. My exam center was Kathmandu Engineering College, Kalimati. I thought I would do okay in math, physics, and other subjects, but I knew my English was weak. I had always struggled with English. As expected, I did reasonably well in most subjects—except for English. Out of desperation, I tried sneaking answers from the guy sitting next to me. But later, I discovered that the exam had different question sets for students seated together. I was devastated when I realized this—I had lost all hope of getting into my dream college. But back then, my young mind didn’t dwell on it for too long. Then came the result day. Those days I used a UTL dongle for the internet—fuck that UTL ([The Downfall of UTL]([https://link-url-here.org](https://newbusinessage.com/article/the-downfall-of-utl))), it barely loaded a webpage. So, I had no choice but to travel two hours to the Pulchowk Campus, where the results were posted on the walls. To give you some context, Pulchowk offered various engineering concentrations. My dream was to get into Electronics Engineering—not because I had a deep understanding of it, but simply because I thought it was cool and had more physics in it. I was a huge fan of modern physics and Feynman, so electronics seemed like the obvious choice. At the time, securing a spot in Pulchowk meant ranking within the top 336 (48 in each Computer, 3xCivil, Mechanical, Electronics, and Electrical) out of thousands of applicants. The acceptance rate was less than 3%. I needed to be within that cutoff.
+After about a month of this ritual, the day of the entrance exam arrived. My exam center was Kathmandu Engineering College, Kalimati. I thought I would do okay in math, physics, and other subjects, but I knew my English was weak. I had always struggled with English. As expected, I did reasonably well in most subjects—except for English. Out of desperation, I tried sneaking answers from the guy sitting next to me. But later, I discovered that the exam had different question sets for students seated together. I was devastated when I realized this—I had lost all hope of getting into my dream college. But back then, my young mind didn’t dwell on it for too long. Then came the result day. Those days I used a UTL dongle for the internet—fuck that UTL ([The Downfall of UTL](https://newbusinessage.com/article/the-downfall-of-utl)), it barely loaded a webpage. So, I had no choice but to travel two hours to the Pulchowk Campus, where the results were posted on the walls. To give you some context, Pulchowk offered various engineering concentrations. My dream was to get into Electronics Engineering—not because I had a deep understanding of it, but simply because I thought it was cool and had more physics in it. I was a huge fan of modern physics and Feynman, so electronics seemed like the obvious choice. At the time, securing a spot in Pulchowk meant ranking within the top 336 (48 in each Computer, 3xCivil, Mechanical, Electronics, and Electrical) out of thousands of applicants. The acceptance rate was less than 3%. I needed to be within that cutoff.
 
 But I wasn’t. I think my rank was above 350—I don’t remember exactly (probably 384?). But I was out. My dreams were crushed. That surreal feeling of faith and destiny shattered in an instant. Fate had other plans for me.
 

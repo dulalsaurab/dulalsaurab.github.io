@@ -84,17 +84,14 @@ By the end of 2017, I found a partner to collect coins with me. Her name is Moni
 
 <div class="row">
     <div class="col-sm mt-2 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/project_3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/project_3.jpg" title="Project Jagriti" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-2 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/project_2.png" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/project_2.png" title="Project Jagriti" class="img-fluid rounded z-depth-1" %}
     </div>
     <!-- <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/project_3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/project_3.jpg" title="Project Jagriti" class="img-fluid rounded z-depth-1" %}
     </div> -->
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
 </div>
 
 <div class="container">                      
@@ -108,28 +105,28 @@ By the end of 2017, I found a partner to collect coins with me. Her name is Moni
         <div class="col">
             <div class="timeline-steps aos-init aos-animate" data-aos="fade-up">
                 <div class="timeline-step">
-                    <div class="timeline-content" data-toggle="popover" data-trigger="hover" data-placement="top" title="" data-content="And here's some amazing content. It's very engaging. Right?" data-original-title="2003">
+                    <div class="timeline-content">
                         <div class="inner-circle"></div>
                         <p class="h6 mt-3 mb-1">Sept, 2017</p>
                         <p class="h6 text-muted mb-0 mb-lg-0">Journey Started</p>
                     </div>
                 </div>
                 <div class="timeline-step">
-                    <div class="timeline-content" data-toggle="popover" data-trigger="hover" data-placement="top" title="" data-content="And here's some amazing content. It's very engaging. Right?" data-original-title="2004">
+                    <div class="timeline-content">
                         <div class="inner-circle"></div>
                         <p class="h6 mt-3 mb-1">2020</p>
                         <p class="h6 text-muted mb-0 mb-lg-0">First Donation</p>
                     </div>
                 </div>
                 <div class="timeline-step">
-                    <div class="timeline-content" data-toggle="popover" data-trigger="hover" data-placement="top" title="" data-content="And here's some amazing content. It's very engaging. Right?" data-original-title="2005">
+                    <div class="timeline-content">
                         <div class="inner-circle"></div>
                         <p class="h6 mt-3 mb-1">2022</p>
                         <p class="h6 text-muted mb-0 mb-lg-0">Coin Exchanged</p>
                     </div>
                 </div>
                 <div class="timeline-step">
-                    <div class="timeline-content" data-toggle="popover" data-trigger="hover" data-placement="top" title="" data-content="And here's some amazing content. It's very engaging. Right?" data-original-title="2010">
+                    <div class="timeline-content">
                         <div class="inner-circle"></div>
                         <p class="h6 mt-3 mb-1">2024</p>
                         <p class="h6 text-muted mb-0 mb-lg-0">Second Exchange</p>
@@ -140,27 +137,25 @@ By the end of 2017, I found a partner to collect coins with me. Her name is Moni
     </div>
 </div>
 
-add text here
-
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/6.jpg" title="Project Jagriti" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/project_1.png" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/project_1.png" title="Project Jagriti" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
-Monika and I have been on a mission to collect coins like crazy. We've been stared at in surprise by people as we picked up pennies in front of stores like "Save a Lot", "Kroger", and on streets like "Baele Street" and "XYZ streets". Some might have thought us crazy, but we didn't let that deter us. As two foreigners picking up pennies everywhere possible, we were determined to make a difference.
+Monika and I have been on a mission to collect coins like crazy. We've been stared at in surprise by people as we picked up pennies in front of stores like "Save a Lot", "Kroger", and on streets like "Beale Street". Some might have thought us crazy, but we didn't let that deter us. As two foreigners picking up pennies everywhere possible, we were determined to make a difference.
 
-During our morning walks, while shopping, and anywhere else we went, we made it a point to pick up every coin we could find. After almost five years of collecting, in August 2022, we decided to cash them in and open a charity account. Our goal was to create a fund with a primary objective of "Empowering Underprivileged Children with Education and Basic Needsin Nepal in the education sector". We took all the coins we had collected to Walmart and exchanged them. The total amount from our first exchange was $120 - an amazing sum considering it was just coins we had picked up from everywhere. We matched the $120 and added some more, bringing our fund to almost $400. Meanwhile, we've also made a few donations, which we'll detail below.
+During our morning walks, while shopping, and anywhere else we went, we made it a point to pick up every coin we could find. After almost five years of collecting, in August 2022, we decided to cash them in and open a charity account. Our goal was to create a fund with a primary objective of "Empowering Underprivileged Children with Education and Basic Needs in Nepal in the education sector". We took all the coins we had collected to Walmart and exchanged them. The total amount from our first exchange was $120 - an amazing sum considering it was just coins we had picked up from everywhere. We matched the $120 and added some more, bringing our fund to almost $400. Meanwhile, we've also made a few donations, which we'll detail below.
 Donation Details: [To be added]
 
 We'd like to thank everyone who has supported us on this journey. This is just the beginning, and we're excited to share our dreams and plans with you in the coming days.
 If you'd like to support our project, please don't hesitate to contact us:
 
-Monika Shah: 901-488-8873, monikashah0627@gmail.com
-Saurab Dulal: 256-665-5731, dulal.saurab@gmail.com
+Monika Shah: monikashah0627@gmail.com
+Saurab Dulal: dulal.saurab@gmail.com
 
 Together, we can make a difference in the lives of kids in Nepal.
 
