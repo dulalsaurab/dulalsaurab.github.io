@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-description: Saurab Dulal, senior software engineer at Handshake AI. Research on networking and mobile health, personal essays, and fiction.
+description: Saurab Dulal, Security Engineer. Trust & Safety for Applied AI at Meta, networking research, personal essays, and fiction.
 
 profile:
   align: right
@@ -16,7 +16,13 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # shows contact and profile links below the name
 ---
 
-I’m a senior software engineer at Handshake AI, where I build infrastructure for AI agents. Before that, I worked on security at Meta and Walmart. My research at the University of Memphis explored how networks can move data more efficiently and keep it private.
+<span id="meta-intro">I’m returning to Meta on January 1, 2027, as a Security Engineer working on Trust & Safety for Applied AI.</span> I’ve built infrastructure for AI agents at Handshake AI and worked on cybersecurity at Walmart. At the University of Memphis, I studied how to move data across networks more efficiently while protecting privacy.
+
+<script>
+  if (Date.now() >= Date.parse("2027-01-01T00:00:00-08:00")) {
+    document.getElementById("meta-intro").textContent = "I’m a Security Engineer at Meta working on Trust & Safety for Applied AI.";
+  }
+</script>
 
 I believe that computers are the most beautiful machines ever created by humanity, and I have dedicated most of my professional life to working with them.
 

@@ -39,20 +39,41 @@ layout: default
           <li class="career-stop career-{{ job.group }}{% unless job.end %} career-now{% endunless %}">
             <div class="career-when">
               <span class="career-date">
-                <time datetime="{{ job.start }}">{{ job.start | append: '-01' | date: '%b %Y' }}</time> –
-                {% if job.end %}<time datetime="{{ job.end }}">{{ job.end | append: '-01' | date: '%b %Y' }}</time>{% else %}<strong>Present</strong>{% endif %}
+                {% unless job.end %}<span class="career-from">From </span>{% endunless %}
+                <time datetime="{{ job.start }}">
+                  {% if job.start.size == 10 %}
+                    {{ job.start | date: '%b %-d, %Y' }}
+                  {% else %}
+                    {{ job.start | append: '-01' | date: '%b %Y' }}
+                  {% endif %}
+                </time>
+                {% if job.end %}
+                  – <time datetime="{{ job.end }}">{{ job.end | append: '-01' | date: '%b %Y' }}</time>
+                {% else %}
+                  <span class="career-present" hidden>– Present</span>
+                {% endif %}
               </span>
-              <span class="career-place">{{ job.location | escape }}</span>
+              {% if job.location %}<span class="career-place">{{ job.location | escape }}</span>{% endif %}
             </div>
             <div class="career-item">
               <h3>{{ job.name | escape }}</h3>
               <p class="career-role">{{ job.role | escape }}</p>
-              <p class="career-detail">{{ job.highlight | escape }}</p>
+              {% if job.highlight %}<p class="career-detail">{{ job.highlight | escape }}</p>{% endif %}
               {% if job.degrees %}<p class="career-degrees">{{ job.degrees | escape }}</p>{% endif %}
             </div>
           </li>
         {% endfor %}
       </ol>
+      <script>
+        document.querySelectorAll(".career-now").forEach(function (entry) {
+          const date = entry.querySelector("time").dateTime;
+          const start = date.length === 7 ? date + "-01" : date;
+          if (Date.now() >= Date.parse(start + "T00:00:00-08:00")) {
+            entry.querySelector(".career-from").hidden = true;
+            entry.querySelector(".career-present").hidden = false;
+          }
+        });
+      </script>
     </div>
   </section>
   <nav class="career-links" aria-label="Research and profiles">

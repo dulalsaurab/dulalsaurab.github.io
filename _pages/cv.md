@@ -6,9 +6,14 @@ nav: true
 nav_order: 5
 description: I build distributed systems for AI agents and security teams.
 timeline:
+  - name: Meta Platforms
+    group: industry
+    start: "2027-01-01"
+    role: Security Engineer, Trust & Safety, Applied AI
   - name: Handshake AI
     group: industry
     start: "2026-07"
+    end: "2026-12"
     location: San Francisco, CA
     role: Senior Software Engineer, Agentic Infrastructure & Security
     highlight: Built a knowledge graph that lets teams search project information by asking questions in plain language.

@@ -1,17 +1,23 @@
 {
   "basics": {
     "name": "Saurab Dulal",
-    "label": "Senior Software Engineer",
+    "label": "Security Engineer",
     "email": "dulal.saurab@gmail.com",
     "url": "https://dulalsaurab.github.io",
     "summary": "I build distributed systems for AI agents and security teams."
   },
   "work": [
     {
+      "name": "Meta Platforms",
+      "position": "Security Engineer, Trust & Safety, Applied AI",
+      "startDate": "2027-01-01"
+    },
+    {
       "name": "Handshake AI",
       "position": "Senior Software Engineer, Agentic Infrastructure & Security",
       "location": "San Francisco, CA",
       "startDate": "2026-07",
+      "endDate": "2026-12",
       "summary": "Built a knowledge graph that lets teams search project information by asking questions in plain language."
     },
     {

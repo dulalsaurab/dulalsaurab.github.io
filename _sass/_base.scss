@@ -1382,11 +1382,6 @@ ninja-keys::part(ninja-input-wrapper) {
   line-height: 1.65;
 }
 
-.home-bio p:first-child {
-  font-size: 1.125rem;
-  font-weight: 400;
-}
-
 .home-section {
   clear: both;
   justify-content: space-between;
@@ -1621,7 +1616,7 @@ button:focus-visible,
   font-variant-numeric: tabular-nums;
 }
 
-.career-date strong {
+.career-present {
   color: var(--career-accent);
 }
 
@@ -1641,7 +1636,7 @@ button:focus-visible,
 }
 
 .career-role {
-  font-weight: 500;
+  font-weight: 400;
   font-size: 0.96rem;
   margin: 0.18rem 0 0;
 }
