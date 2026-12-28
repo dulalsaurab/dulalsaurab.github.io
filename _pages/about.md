@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='mailto:dulal.saurab@gmail.com'>DULAL.SAURAB@GMAIL.COM</a>
+description: Saurab Dulal, senior software engineer at Handshake AI. Research on networking and mobile health, personal essays, and fiction.
 
 profile:
   align: right
@@ -13,11 +13,13 @@ profile:
 
 news: false # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: true # shows contact and profile links below the name
 ---
 
-I am fascinated by patterns of life, the evolution of humans, machines, and the self. I enjoy reflecting on the past, particularly events that have affected me and those around me, and exploring the consequences these incidents had on the people (friends, family), places (home), and objects connected to them. I love reading fiction, although I am not very skilled at writing. I read science to better understand the external world, and I explore spirituality to gain insight into the self and our connections.
+I’m a senior software engineer at Handshake AI, where I build infrastructure for AI agents. Before that, I worked on security at Meta and Walmart. My research at the University of Memphis explored how networks can move data more efficiently and keep it private.
 
 I believe that computers are the most beautiful machines ever created by humanity, and I have dedicated most of my professional life to working with them.
 
-Currently, I am a Security Engineer at Meta Platforms, where I focus on investigating and mitigating cyberattacks. I am passionate about various aspects of computing, including architecture, networks, links, applications, and more.
+I am fascinated by patterns of life, the evolution of humans, machines, and the self. I enjoy reflecting on the past, particularly events that have affected me and those around me, and exploring the consequences these incidents had on the people (friends, family), places (home), and objects connected to them.
+
+I love reading fiction, although I am not very skilled at writing. I read science to better understand the external world, and I explore spirituality to gain insight into the self and our connections.

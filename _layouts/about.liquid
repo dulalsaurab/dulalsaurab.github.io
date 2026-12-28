@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<div class="post">
+<div class="post home-page">
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
@@ -11,7 +11,22 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
+    {% if page.social %}
+      <nav class="home-links" aria-label="Contact and profiles">
+        {% if site.data.socials.email %}
+          <a href="mailto:{{ site.data.socials.email | encode_email }}">{{ site.data.socials.email }}</a>
+        {% endif %}
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        {% if site.data.socials.github_username %}
+          <a href="https://github.com/{{ site.data.socials.github_username }}/">GitHub</a>
+        {% endif %}
+        {% if site.data.socials.scholar_userid %}
+          <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+        {% endif %}
+        {% if site.data.socials.rss_icon %}<a href="{{ '/feed.xml' | relative_url }}">RSS</a>{% endif %}
+      </nav>
+    {% endif %}
   </header>
 
   <article>
@@ -22,13 +37,12 @@ layout: default
           {% if page.profile.image_circular %}
             {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
           {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
+            {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3 }}px, (min-width: 576px) 30vw, 144px{% endcapture %}
+          {% capture portrait_alt %}{{ site.first_name }} {{ site.last_name }}{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=portrait_alt
             cache_bust=true
           %}
         {% endif %}
@@ -38,7 +52,7 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix home-bio">{{ content }}</div>
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
@@ -49,28 +63,21 @@ layout: default
     {% endif %}
 
     <!-- Latest posts -->
-    {% if site.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
+    {% if site.latest_posts.enabled and site.posts.size > 0 %}
+      <div class="home-section">
+        <h2>Latest writing</h2>
+        <a href="{{ '/blog/' | relative_url }}">All posts <span aria-hidden="true">→</span></a>
+      </div>
       {% include latest_posts.liquid %}
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
+      <div class="home-section">
+        <h2>Selected publications</h2>
+        <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
       </div>
+      {% include selected_papers.liquid %}
     {% endif %}
 
     {% if site.newsletter.enabled and site.footer_fixed %}

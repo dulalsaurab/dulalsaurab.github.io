@@ -1,31 +1,51 @@
 {
   "basics": {
     "name": "Saurab Dulal",
-    "label": "Wanderer",
+    "label": "Senior Software Engineer",
     "email": "dulal.saurab@gmail.com",
     "url": "https://dulalsaurab.github.io",
-    "summary": "Computers, physics, nature, and imagination"
+    "summary": "I build distributed systems for AI agents and security teams."
   },
   "work": [
     {
+      "name": "Handshake AI",
+      "position": "Senior Software Engineer, Agentic Infrastructure & Security",
+      "location": "San Francisco, CA",
+      "startDate": "2026-07",
+      "summary": "Built a knowledge graph that lets teams search project information by asking questions in plain language."
+    },
+    {
+      "name": "Meta Platforms",
+      "position": "Security Engineer, Central Integrity & Security",
+      "location": "Menlo Park, CA",
+      "startDate": "2025-03",
+      "endDate": "2026-07",
+      "summary": "Led a redesign that helped investigators trace coordinated abuse across more than 3 million nodes and connections, up from 60,000."
+    },
+    {
       "name": "Walmart Global Tech",
       "position": "Senior System and Infrastructure Engineer, Cybersecurity",
-      "url": "https://www.walmart.com",
+      "location": "Reston, VA",
       "startDate": "2023-09-25",
       "endDate": "2025-03-31",
-      "summary": "Combating bots and DDoS attacks"
+      "summary": "Built tools to detect and block malicious bots and DDoS attacks by analyzing incoming traffic in real time.",
+      "url": "https://www.walmart.com"
     },
     {
-      "name": "Network Research Lab @ University of Memphis",
-      "position": "Research Assistant",
+      "name": "University of Memphis",
+      "position": "Research Engineer, Network Research Lab",
+      "location": "Memphis, TN",
       "startDate": "2017-08-01",
-      "endDate": "2023-08-31"
+      "endDate": "2023-08-31",
+      "summary": "Developed a method that reduced redundant network traffic by 80%. Maintained Mini-NDN, an open-source network emulator."
     },
     {
-      "name": "Logic Information System (LIS), LogicInfo",
+      "name": "Logic Information System",
       "position": "Senior Software Engineer, Business Intelligence",
+      "location": "Nepal and Minneapolis",
       "startDate": "2014-10-01",
-      "endDate": "2017-06-30"
+      "endDate": "2017-06-30",
+      "summary": "Built a data warehouse and pipelines to analyze terabytes of retail data."
     }
   ],
   "education": [
@@ -35,7 +55,7 @@
       "url": "https://www.memphis.edu/",
       "area": "Computer Science",
       "studyType": "Ph.D.",
-      "startDate": "2021-01-01",
+      "startDate": "2020-01",
       "endDate": "2023-08-31"
     },
     {

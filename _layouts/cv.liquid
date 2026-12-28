@@ -1,122 +1,63 @@
 ---
 layout: default
 ---
-{% unless site.data.resume %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
-
-    <article>
-      <div class="cv">
-        {% for entry in site.data.cv %}
-          <a class="anchor" id="{{ entry.title }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
-            <div>
-              {% if entry.type == 'list' %}
-                {% include cv/list.liquid %}
-              {% elsif entry.type == 'map' %}
-                {% include cv/map.liquid %}
-              {% elsif entry.type == 'nested_list' %}
-                {% include cv/nested_list.liquid %}
-              {% elsif entry.type == 'time_table' %}
-                {% include cv/time_table.liquid %}
-              {% elsif entry.type == 'list_groups' %}
-                {% include cv/list_groups.liquid %}
-              {% else %}
-                {{ entry.contents }}
-              {% endif %}
+<article class="career">
+  <header class="career-intro">
+    <p class="career-kicker">Curriculum vitae</p>
+    <h1>{{ site.first_name }} {{ site.last_name }}<span>, PhD</span></h1>
+    <p class="career-summary">{{ page.description | escape }}</p>
+    <svg class="career-art" viewBox="0 0 260 114" fill="none" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="cv-wave" d="M0 55 C51 55 65 -10 119 51 S203 86 260 21"/>
+      </defs>
+      <g stroke="currentColor" stroke-width="0.85" opacity=".45">
+        <use href="#cv-wave" transform="translate(0 -12)"/>
+        <use href="#cv-wave" transform="translate(0 -7)"/>
+        <use href="#cv-wave" transform="translate(0 -2)"/>
+        <use href="#cv-wave" transform="translate(0 3)"/>
+        <use href="#cv-wave" transform="translate(0 8)"/>
+        <use href="#cv-wave" transform="translate(0 13)"/>
+        <use href="#cv-wave" transform="translate(0 18)"/>
+        <use href="#cv-wave" transform="translate(0 23)"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="0" cy="43" r="3"/><circle cx="119" cy="59" r="4"/><circle cx="260" cy="44" r="3"/>
+      </g>
+    </svg>
+  </header>
+  <section aria-labelledby="career-heading">
+    <h2 id="career-heading">Career timeline</h2>
+    <div class="career-view">
+      <input type="radio" name="career-view" id="career-all" checked>
+      <label for="career-all">All</label>
+      <input type="radio" name="career-view" id="career-industry">
+      <label for="career-industry">Industry</label>
+      <input type="radio" name="career-view" id="career-research">
+      <label for="career-research">Research</label>
+      <ol class="career-list" role="list">
+        {% for job in page.timeline %}
+          <li class="career-stop career-{{ job.group }}{% unless job.end %} career-now{% endunless %}">
+            <div class="career-when">
+              <span class="career-date">
+                <time datetime="{{ job.start }}">{{ job.start | append: '-01' | date: '%b %Y' }}</time> –
+                {% if job.end %}<time datetime="{{ job.end }}">{{ job.end | append: '-01' | date: '%b %Y' }}</time>{% else %}<strong>Present</strong>{% endif %}
+              </span>
+              <span class="career-place">{{ job.location | escape }}</span>
             </div>
-          </div>
-        {% endfor %}
-      </div>
-    </article>
-  </div>
-{% else %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-          >
-            <i class="fa-solid fa-file-pdf"></i>
-          </a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
-
-    <article>
-      <div class="cv">
-        {% for data in site.data.resume %}
-          {% if site.jsonresume and site.jsonresume.size > 0 %}
-            {% unless site.jsonresume contains data[0] %}
-              {% continue %}
-            {% endunless %}
-          {% endif %}
-          {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
-          <a class="anchor" id="{{ data[0] }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>
-            <div>
-              {% case data[0] %}
-                {% when 'basics' %}
-                  {% include resume/basics.liquid %}
-                {% when 'education' %}
-                  {% include resume/education.liquid %}
-                {% when 'work' %}
-                  {% include resume/work.liquid %}
-                {% when 'volunteer' %}
-                  {% include resume/volunteer.liquid %}
-                {% when 'projects' %}
-                  {% include resume/projects.liquid %}
-                {% when 'awards' %}
-                  {% include resume/awards.liquid %}
-                {% when 'skills' %}
-                  {% include resume/skills.liquid %}
-                {% when 'publications' %}
-                  {% include resume/publications.liquid %}
-                {% when 'languages' %}
-                  {% include resume/languages.liquid %}
-                {% when 'interests' %}
-                  {% include resume/interests.liquid %}
-                {% when 'certificates' %}
-                  {% include resume/certificates.liquid %}
-                {% when 'references' %}
-                  {% include resume/references.liquid %}
-                {% else %}
-
-              {% endcase %}
+            <div class="career-item">
+              <h3>{{ job.name | escape }}</h3>
+              <p class="career-role">{{ job.role | escape }}</p>
+              <p class="career-detail">{{ job.highlight | escape }}</p>
+              {% if job.degrees %}<p class="career-degrees">{{ job.degrees | escape }}</p>{% endif %}
             </div>
-          </div>
+          </li>
         {% endfor %}
-      </div>
-    </article>
-  </div>
-{% endunless %}
+      </ol>
+    </div>
+  </section>
+  <nav class="career-links" aria-label="Research and profiles">
+    <a href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">→</span></a>
+    <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar <span aria-hidden="true">↗</span></a>
+    <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</article>

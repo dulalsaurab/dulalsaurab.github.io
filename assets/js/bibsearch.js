@@ -1,70 +1,64 @@
 import { highlightSearchTerm } from "./highlight-search-term.js";
 
 document.addEventListener("DOMContentLoaded", function () {
-  // actual bibsearch logic
-  const filterItems = (searchTerm) => {
-    document.querySelectorAll(".bibliography, .unloaded").forEach((element) => element.classList.remove("unloaded"));
+  const input = document.getElementById("bibsearch");
+  const status = document.getElementById("bibsearch-status");
+  if (!input || !status) return;
 
-    // highlight-search-term
-    if (CSS.highlights) {
-      const nonMatchingElements = highlightSearchTerm({ search: searchTerm, selector: ".bibliography > li" });
-      if (nonMatchingElements == null) {
-        return;
-      }
-      nonMatchingElements.forEach((element) => {
-        element.classList.add("unloaded");
-      });
-    } else {
-      // Simply add unloaded class to all non-matching items if Browser does not support CSS highlights
-      document.querySelectorAll(".bibliography > li").forEach((element, index) => {
-        const text = element.innerText.toLowerCase();
-        if (text.indexOf(searchTerm) == -1) {
-          element.classList.add("unloaded");
-        }
-      });
+  const selector = ".publications ol.bibliography > li";
+  const normalize = (text) => text.toLowerCase().replace(/\s+/g, " ").trim();
+  const papers = Array.from(document.querySelectorAll(selector), (item) => ({
+    item,
+    text: normalize(
+      Array.from(item.querySelectorAll(".title, .author, .periodical"), (field) =>
+        field.dataset.authors || field.textContent
+      ).join(" ")
+    ),
+  }));
+  let timer;
+
+  function filterItems() {
+    const term = normalize(input.value);
+    let count = 0;
+    for (const { item, text } of papers) {
+      item.hidden = !text.includes(term);
+      if (!item.hidden) count++;
     }
 
-    document.querySelectorAll("h2.bibliography").forEach(function (element) {
-      let iterator = element.nextElementSibling; // get next sibling element after h2, which can be h3 or ol
-      let hideFirstGroupingElement = true;
-      // iterate until next group element (h2), which is already selected by the querySelectorAll(-).forEach(-)
-      while (iterator && iterator.tagName !== "H2") {
-        if (iterator.tagName === "OL") {
-          const ol = iterator;
-          const unloadedSiblings = ol.querySelectorAll(":scope > li.unloaded");
-          const totalSiblings = ol.querySelectorAll(":scope > li");
-
-          if (unloadedSiblings.length === totalSiblings.length) {
-            ol.previousElementSibling.classList.add("unloaded"); // Add the '.unloaded' class to the previous grouping element (e.g. year)
-            ol.classList.add("unloaded"); // Add the '.unloaded' class to the OL itself
-          } else {
-            hideFirstGroupingElement = false; // there is at least some visible entry, don't hide the first grouping element
-          }
-        }
-        iterator = iterator.nextElementSibling;
-      }
-      // Add unloaded class to first grouping element (e.g. year) if no item left in this group
-      if (hideFirstGroupingElement) {
-        element.classList.add("unloaded");
-      }
+    // The site groups its bibliography by year, with a heading before each list.
+    document.querySelectorAll(".publications ol.bibliography").forEach((list) => {
+      list.hidden = !list.querySelector(":scope > li:not([hidden])");
+      const heading = list.previousElementSibling;
+      if (heading && heading.matches("h2.bibliography")) heading.hidden = list.hidden;
     });
-  };
 
-  const updateInputField = () => {
-    const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
-    document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
-  };
+    status.textContent = count === 0
+      ? "No matching publications. Try another term or clear the search."
+      : count + (count === 1 ? " publication" : " publications");
 
-  // Sensitive search. Only start searching if there's been no input for 300 ms
-  let timeoutId;
-  document.getElementById("bibsearch").addEventListener("input", function () {
-    clearTimeout(timeoutId); // Clear the previous timeout
-    const searchTerm = this.value.toLowerCase();
-    timeoutId = setTimeout(filterItems(searchTerm), 300);
+    if (window.CSS && CSS.highlights && window.Highlight) {
+      highlightSearchTerm({ search: term, selector });
+    }
+  }
+
+  function readHash() {
+    clearTimeout(timer);
+    const raw = window.location.hash.slice(1);
+    let value = raw;
+    try {
+      value = decodeURIComponent(raw);
+    } catch (error) {
+      // A literal percent sign in the URL is valid search text.
+    }
+    // Preserve direct links to a paper instead of filtering by its citation key.
+    input.value = value && document.getElementById(value) ? "" : value;
+    filterItems();
+  }
+
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(filterItems, 200);
   });
-
-  window.addEventListener("hashchange", updateInputField); // Update the filter when the hash changes
-
-  updateInputField(); // Update filter when page loads
+  window.addEventListener("hashchange", readHash);
+  readHash();
 });

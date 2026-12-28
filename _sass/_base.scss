@@ -714,7 +714,7 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
+    color: var(--global-text-color);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
@@ -1341,4 +1341,402 @@ ninja-keys::part(ninja-input-wrapper) {
 ::highlight(search) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
+}
+
+// Homepage
+.home-page .post-title {
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.home-links,
+.home-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1.25rem;
+}
+
+.home-links {
+  margin: 0.75rem 0 1.75rem;
+  font-weight: 500;
+}
+
+.home-links a,
+.home-section a {
+  padding: 0.25rem 0;
+  overflow-wrap: anywhere;
+}
+
+.home-page .profile figure {
+  margin-bottom: 0;
+}
+
+.home-page .more-info {
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.home-bio {
+  line-height: 1.65;
+}
+
+.home-bio p:first-child {
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.home-section {
+  clear: both;
+  justify-content: space-between;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--global-divider-color);
+  margin: 2rem 0 0.75rem;
+}
+
+.home-section h2 {
+  margin: 0;
+  font-size: 1.55rem;
+  letter-spacing: -0.025em;
+  font-weight: 500;
+}
+
+.home-page .news th {
+  white-space: nowrap;
+  padding-right: 1rem;
+}
+
+@media (max-width: 575px) {
+  .home-page .profile {
+    width: 9rem;
+    margin: 0 auto 1rem;
+    float: none !important;
+  }
+
+  .home-page .news th {
+    font-size: 0.825rem;
+    padding-right: 0.5rem;
+  }
+}
+
+.publication-filter label {
+  display: block;
+  font-weight: 500;
+}
+
+.publication-filter input {
+  margin: 0;
+  max-width: 100%;
+}
+
+#bibsearch-status {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.publications .title a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-color: var(--global-theme-color);
+}
+
+.publications .title a:hover {
+  color: var(--global-theme-color);
+}
+
+a:focus-visible,
+button:focus-visible,
+#bibsearch:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 2px;
+}
+
+/* CV timeline */
+.career {
+  --career-accent: var(--global-theme-color);
+  --career-rule: var(--global-divider-color);
+  --career-paper: var(--global-bg-color);
+  color: var(--global-text-color);
+  line-height: 1.5;
+  padding-bottom: 1rem;
+}
+
+.career-intro {
+  position: relative;
+  padding: 0.5rem 0 2rem;
+  margin-bottom: 1.9rem;
+  border-bottom: 1px solid var(--career-rule);
+}
+
+.career .career-kicker {
+  color: var(--career-accent);
+  font-size: 0.71rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin: 0 0 0.6rem;
+}
+
+.career h1 {
+  margin: 0;
+  font: 400 clamp(2.25rem, 6vw, 3.75rem)/1.12 Georgia, "Times New Roman", serif;
+  letter-spacing: -0.045em;
+}
+
+.career h1 span {
+  color: var(--career-accent);
+  font-size: 0.63em;
+  font-style: italic;
+  letter-spacing: -0.035em;
+}
+
+.career-summary {
+  font-size: 1.05rem;
+  margin: 0.6rem 0 0;
+}
+
+.career-art {
+  color: var(--career-accent);
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  width: 28%;
+  overflow: visible;
+}
+
+.career h2 {
+  margin: 0;
+  font-size: 1.45rem;
+  letter-spacing: -0.03em;
+  line-height: 2.5rem;
+  font-weight: 600;
+}
+
+.career-view {
+  margin-top: -2.5rem;
+  text-align: right;
+}
+
+.career-view > input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+
+.career-view > label {
+  display: inline-block;
+  font-size: 0.875rem;
+  line-height: 2.5rem;
+  padding: 0 0.72rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 0;
+  color: inherit;
+  border-bottom: 2px solid transparent;
+}
+
+.career-view > input:checked + label,
+.career-view > label:hover {
+  color: var(--career-accent);
+  border-bottom-color: currentColor;
+}
+
+.career-view > input:focus-visible + label {
+  outline: 2px solid var(--career-accent);
+  outline-offset: 2px;
+}
+
+#career-industry:checked ~ .career-list .career-research,
+#career-research:checked ~ .career-list .career-industry {
+  display: none;
+}
+
+.career-list {
+  list-style: none;
+  padding: 0;
+  margin: 2.15rem 0 0;
+  text-align: left;
+}
+
+.career-stop {
+  position: relative;
+  display: grid;
+  grid-template-columns: 11.25rem minmax(0, 1fr);
+  column-gap: 3.75rem;
+  padding-bottom: 2.2rem;
+  break-inside: avoid;
+}
+
+.career-stop::before,
+.career-stop::after {
+  content: "";
+  position: absolute;
+  left: 13.125rem;
+  top: 0.85rem;
+}
+
+.career-stop::before {
+  bottom: -0.85rem;
+  width: 1px;
+  background: var(--career-rule);
+}
+
+.career-stop:last-child,
+#career-research:checked ~ .career-list .career-research {
+  padding-bottom: 0;
+}
+
+.career-stop:last-child::before,
+#career-research:checked ~ .career-list .career-research::before {
+  display: none;
+}
+
+.career-stop::after {
+  box-sizing: border-box;
+  width: 0.68rem;
+  height: 0.68rem;
+  transform: translate(-46%, -50%);
+  border-radius: 50%;
+  border: 2px solid var(--career-accent);
+  background: var(--career-paper);
+}
+
+.career-now::after {
+  background: var(--career-accent);
+  box-shadow: 0 0 0 5px rgba(181, 9, 172, 0.12);
+}
+
+.career-when {
+  padding-top: 0.16rem;
+  text-align: right;
+}
+
+.career-date {
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.career-date strong {
+  color: var(--career-accent);
+}
+
+.career-place {
+  display: block;
+  font-size: 0.825rem;
+  margin-top: 0.25rem;
+  opacity: 0.72;
+}
+
+.career h3 {
+  margin: 0;
+  font-size: 1.32rem;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  font-weight: 650;
+}
+
+.career-role {
+  font-weight: 500;
+  font-size: 0.96rem;
+  margin: 0.18rem 0 0;
+}
+
+.career-detail {
+  margin: 0.55rem 0 0;
+  line-height: 1.6;
+  font-size: 0.96rem;
+  opacity: 0.8;
+}
+
+.career .career-degrees {
+  margin: 0.55rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--career-accent);
+}
+
+.career-links {
+  margin-top: 2.2rem;
+  border-top: 1px solid var(--career-rule);
+  padding: 1.3rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.career-links a span {
+  color: inherit;
+}
+
+@media (max-width: 760px) {
+  .career-art {
+    display: none;
+  }
+
+  .career-stop {
+    display: block;
+    padding-left: 1.8rem;
+    padding-bottom: 1.8rem;
+  }
+
+  .career-stop::before,
+  .career-stop::after {
+    left: 0.42rem;
+    top: 0.72rem;
+  }
+
+  .career-stop::before {
+    bottom: -0.72rem;
+  }
+
+  .career-when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 0.85rem;
+    text-align: left;
+    align-items: baseline;
+    padding: 0;
+    margin-bottom: 0.35rem;
+  }
+
+  .career-place {
+    margin: 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .career-view {
+    margin-top: 0.5rem;
+    text-align: left;
+  }
+
+  .career-list {
+    margin-top: 1.55rem;
+  }
+
+  .career-intro {
+    margin-bottom: 1.1rem;
+    padding-bottom: 1.4rem;
+  }
+}
+
+@media print {
+  .career-view > label, .career-view > input, .career-art {
+    display: none;
+  }
+
+  .career-view {
+    margin: 0;
+  }
+
+  .career .career-list .career-stop {
+    display: grid !important;
+  }
 }
