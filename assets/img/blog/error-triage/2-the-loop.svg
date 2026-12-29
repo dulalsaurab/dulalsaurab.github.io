@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Arial,Helvetica,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c5c5c"/></marker></defs>
+<rect width="1000" height="300" fill="#ffffff"/>
+<g font-size="17" text-anchor="middle">
+<rect x="20" y="70" width="210" height="120" rx="10" fill="#f6f6f5" stroke="#8a8a8a"/>
+<text x="125" y="108" font-weight="bold" fill="#1a1a1a">1. Read the error</text>
+<text x="125" y="136" font-size="14" fill="#444">Clean the summary</text>
+<text x="125" y="158" font-size="14" fill="#444">Look for an existing ticket</text>
+<rect x="270" y="70" width="210" height="120" rx="10" fill="#efecfc" stroke="#6a4ce2"/>
+<text x="375" y="108" font-weight="bold" fill="#3c2a8f">2. Investigate</text>
+<text x="375" y="136" font-size="14" fill="#3c2a8f">Agent reads the code</text>
+<text x="375" y="158" font-size="14" fill="#3c2a8f">Read-only, one commit</text>
+<rect x="520" y="70" width="210" height="120" rx="10" fill="#e4f5f1" stroke="#008f74"/>
+<text x="625" y="108" font-weight="bold" fill="#005c4b">3. File the ticket</text>
+<text x="625" y="136" font-size="14" fill="#005c4b">Symptom as the title</text>
+<text x="625" y="158" font-size="14" fill="#005c4b">Cause, fix, confidence</text>
+<rect x="770" y="70" width="210" height="120" rx="10" fill="#e4f5f1" stroke="#008f74"/>
+<text x="875" y="108" font-weight="bold" fill="#005c4b">4. Post the finding</text>
+<text x="875" y="136" font-size="14" fill="#005c4b">Full write-up as</text>
+<text x="875" y="158" font-size="14" fill="#005c4b">the first comment</text>
+</g>
+<g stroke="#5c5c5c" stroke-width="2"><line x1="232" y1="130" x2="266" y2="130" marker-end="url(#a)"/><line x1="482" y1="130" x2="516" y2="130" marker-end="url(#a)"/><line x1="732" y1="130" x2="766" y2="130" marker-end="url(#a)"/></g>
+<g font-size="14" fill="#444" text-anchor="middle">
+<text x="125" y="225">Error tracker</text><text x="375" y="225">Agent platform + code host</text><text x="750" y="225">Issue tracker</text>
+<text x="500" y="268" fill="#6b6b6b">Each step is claimed in a local database before it runs, so a rerun never repeats it.</text>
+</g>
+<text x="500" y="40" font-size="15" fill="#6b6b6b" text-anchor="middle">A person decides what happens next. Nothing writes code.</text>
+</svg>
