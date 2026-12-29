@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" font-family="Arial,Helvetica,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c5c5c"/></marker></defs>
+<rect width="1000" height="340" fill="#ffffff"/>
+<g font-size="17" font-weight="bold" fill="#1a1a1a"><text x="20" y="40">Act, then record</text><text x="20" y="200">Claim, then act, then record</text></g>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="60" width="200" height="60" rx="8" fill="#f6f6f5" stroke="#8a8a8a"/><text x="120" y="95" fill="#1a1a1a">Create the ticket</text>
+<rect x="260" y="60" width="200" height="60" rx="8" fill="#fdeaea" stroke="#cf2e2f"/><text x="360" y="88" fill="#8f1d1e">Crash before</text><text x="360" y="106" fill="#8f1d1e">saving the result</text>
+<rect x="500" y="60" width="200" height="60" rx="8" fill="#f6f6f5" stroke="#8a8a8a"/><text x="600" y="88" fill="#1a1a1a">Rerun: no record,</text><text x="600" y="106" fill="#1a1a1a">so act again</text>
+<rect x="740" y="60" width="240" height="60" rx="8" fill="#fdeaea" stroke="#cf2e2f"/><text x="860" y="95" fill="#8f1d1e" font-weight="bold">Duplicate ticket</text>
+<rect x="20" y="220" width="200" height="60" rx="8" fill="#eaf2fc" stroke="#1f6fd0"/><text x="120" y="248" fill="#13467f">Save a claim</text><text x="120" y="266" fill="#13467f">(one run only)</text>
+<rect x="260" y="220" width="200" height="60" rx="8" fill="#f6f6f5" stroke="#8a8a8a"/><text x="360" y="248" fill="#1a1a1a">Create the ticket,</text><text x="360" y="266" fill="#1a1a1a">then crash</text>
+<rect x="500" y="220" width="200" height="60" rx="8" fill="#f6f6f5" stroke="#8a8a8a"/><text x="600" y="248" fill="#1a1a1a">Rerun finds</text><text x="600" y="266" fill="#1a1a1a">an open claim</text>
+<rect x="740" y="220" width="240" height="60" rx="8" fill="#e4f5f1" stroke="#008f74"/><text x="860" y="248" fill="#005c4b" font-weight="bold">A person checks once</text><text x="860" y="266" fill="#005c4b">No duplicate</text>
+</g>
+<g stroke="#5c5c5c" stroke-width="2">
+<line x1="222" y1="90" x2="256" y2="90" marker-end="url(#a)"/><line x1="462" y1="90" x2="496" y2="90" marker-end="url(#a)"/><line x1="702" y1="90" x2="736" y2="90" marker-end="url(#a)"/>
+<line x1="222" y1="250" x2="256" y2="250" marker-end="url(#a)"/><line x1="462" y1="250" x2="496" y2="250" marker-end="url(#a)"/><line x1="702" y1="250" x2="736" y2="250" marker-end="url(#a)"/>
+</g>
+<text x="500" y="320" font-size="14" fill="#6b6b6b" text-anchor="middle">An outcome we can't confirm goes to a person. It is never retried automatically.</text>
+</svg>
